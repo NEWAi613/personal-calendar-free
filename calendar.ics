@@ -6,90 +6,86 @@ METHOD:PUBLISH
 X-WR-CALNAME:北京海淀生活提醒
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:47bd5f15cced7a2916796c5c5ddfa4dc26c2b91d@personal-calendar-free
-DTSTAMP:20261225T022815Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:晴 -11--4℃｜穿衣：羽绒服/厚外套，重点保暖
-DESCRIPTION:天气：晴\n温度：-11--4℃\n穿衣推荐：羽绒服/
- 厚外套，重点保暖\n风力：白天西北风微风，夜间北风
+UID:2fd6c0cc06e5f33690b7b8fa08c89217729ab675@personal-calendar-free
+DTSTAMP:20261226T021536Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:晴转多云 -10-0℃｜穿衣：羽绒服/厚外套，重点保
+ 暖，昼夜温差大
+DESCRIPTION:天气：晴转多云\n温度：-10-0℃\n穿衣推荐：羽
+ 绒服/厚外套，重点保暖，昼夜温差大\n风力：白天西北
+ 风微风，夜间西南风微风\n数据源：中国气象局 CMA\n站
+ 点：海淀 (54399)
+END:VEVENT
+BEGIN:VEVENT
+UID:ac658bc07a2a6c31cdbfd5dd068664f73c6f82da@personal-calendar-free
+DTSTAMP:20261226T021536Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:晴 -5-3℃｜穿衣：羽绒服/厚外套，重点保暖
+DESCRIPTION:天气：晴\n温度：-5-3℃\n穿衣推荐：羽绒服/厚
+ 外套，重点保暖\n风力：白天西南风微风，夜间北风微
+ 风\n数据源：中国气象局 CMA\n站点：海淀 (54399)
+END:VEVENT
+BEGIN:VEVENT
+UID:8d9cc571c4f78cde1beb4675c60a186681a4ff4d@personal-calendar-free
+DTSTAMP:20261226T021536Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:晴 -9-3℃｜穿衣：羽绒服/厚外套，重点保暖，昼
+ 夜温差大
+DESCRIPTION:天气：晴\n温度：-9-3℃\n穿衣推荐：羽绒服/厚
+ 外套，重点保暖，昼夜温差大\n风力：白天东北风微风
+ ，夜间西北风微风\n数据源：中国气象局 CMA\n站点：海
+ 淀 (54399)
+END:VEVENT
+BEGIN:VEVENT
+UID:23194092c1ff9cd6a7089f50b86f5ac2eaa8a255@personal-calendar-free
+DTSTAMP:20261226T021536Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:晴转多云 -6-4℃｜穿衣：羽绒服/厚外套，重点保
+ 暖，昼夜温差大
+DESCRIPTION:天气：晴转多云\n温度：-6-4℃\n穿衣推荐：羽
+ 绒服/厚外套，重点保暖，昼夜温差大\n风力：白天西南
+ 风微风，夜间西南风微风\n数据源：中国气象局 CMA\n站
+ 点：海淀 (54399)
+END:VEVENT
+BEGIN:VEVENT
+UID:c1d5365e0b37f9fba85d0ad89748c876ac0c0f72@personal-calendar-free
+DTSTAMP:20261226T021536Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:多云 -5-4℃｜穿衣：羽绒服/厚外套，重点保暖
+DESCRIPTION:天气：多云\n温度：-5-4℃\n穿衣推荐：羽绒服/
+ 厚外套，重点保暖\n风力：白天西南风微风，夜间西风
  微风\n数据源：中国气象局 CMA\n站点：海淀 (54399)
 END:VEVENT
 BEGIN:VEVENT
-UID:edb0271c5093c919645989a1ecd106d8a33a1f66@personal-calendar-free
-DTSTAMP:20261225T022815Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:晴转多云 -10--1℃｜穿衣：羽绒服/厚外套，重点保
+UID:2451a1233b211884116370a1184bedb05540ec1e@personal-calendar-free
+DTSTAMP:20261226T021536Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:晴 -6-3℃｜穿衣：羽绒服/厚外套，重点保暖
+DESCRIPTION:天气：晴\n温度：-6-3℃\n穿衣推荐：羽绒服/厚
+ 外套，重点保暖\n风力：白天西南风微风，夜间西南风
+ 微风\n数据源：中国气象局 CMA\n站点：海淀 (54399)
+END:VEVENT
+BEGIN:VEVENT
+UID:1fb6721b09c0b327681f9ac5154d1ca03d8a01e0@personal-calendar-free
+DTSTAMP:20261226T021536Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:晴转多云 -6-2℃｜穿衣：羽绒服/厚外套，重点保
  暖
-DESCRIPTION:天气：晴转多云\n温度：-10--1℃\n穿衣推荐：羽
- 绒服/厚外套，重点保暖\n风力：白天西北风微风，夜间
+DESCRIPTION:天气：晴转多云\n温度：-6-2℃\n穿衣推荐：羽
+ 绒服/厚外套，重点保暖\n风力：白天西南风微风，夜间
  西南风微风\n数据源：中国气象局 CMA\n站点：海淀 (54399
  )
 END:VEVENT
 BEGIN:VEVENT
-UID:2d824a82cbc758a3dfd3c16c1d9ea02c811ad8e5@personal-calendar-free
-DTSTAMP:20261225T022815Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:多云转晴 -8-4℃｜穿衣：羽绒服/厚外套，重点保
- 暖，昼夜温差大
-DESCRIPTION:天气：多云转晴\n温度：-8-4℃\n穿衣推荐：羽
- 绒服/厚外套，重点保暖，昼夜温差大\n风力：白天西南
- 风微风，夜间北风微风\n数据源：中国气象局 CMA\n站点
- ：海淀 (54399)
-END:VEVENT
-BEGIN:VEVENT
-UID:4336084ab201f1131bf3033ce1faf74d518cb179@personal-calendar-free
-DTSTAMP:20261225T022815Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:晴 -8-2℃｜穿衣：羽绒服/厚外套，重点保暖，昼
- 夜温差大
-DESCRIPTION:天气：晴\n温度：-8-2℃\n穿衣推荐：羽绒服/厚
- 外套，重点保暖，昼夜温差大\n风力：白天西南风微风
- ，夜间西南风微风\n数据源：中国气象局 CMA\n站点：海
- 淀 (54399)
-END:VEVENT
-BEGIN:VEVENT
-UID:cc0014881aa903763dc94c5cae4d9940d085f732@personal-calendar-free
-DTSTAMP:20261225T022815Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:晴转多云 -7-3℃｜穿衣：羽绒服/厚外套，重点保
- 暖，昼夜温差大
-DESCRIPTION:天气：晴转多云\n温度：-7-3℃\n穿衣推荐：羽
- 绒服/厚外套，重点保暖，昼夜温差大\n风力：白天西南
- 风微风，夜间西南风微风\n数据源：中国气象局 CMA\n站
- 点：海淀 (54399)
-END:VEVENT
-BEGIN:VEVENT
-UID:7d169eedfe944d3e5bc50eb7f36e24f3c595e468@personal-calendar-free
-DTSTAMP:20261225T022815Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:多云转晴 -6-4℃｜穿衣：羽绒服/厚外套，重点保
- 暖，昼夜温差大
-DESCRIPTION:天气：多云转晴\n温度：-6-4℃\n穿衣推荐：羽
- 绒服/厚外套，重点保暖，昼夜温差大\n风力：白天西南
- 风微风，夜间西南风微风\n数据源：中国气象局 CMA\n站
- 点：海淀 (54399)
-END:VEVENT
-BEGIN:VEVENT
-UID:c10bd79da980a9124a5c65768a1d9a8e64f239bf@personal-calendar-free
-DTSTAMP:20261225T022815Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:多云 -5-5℃｜穿衣：羽绒服/厚外套，重点保暖，
- 昼夜温差大
-DESCRIPTION:天气：多云\n温度：-5-5℃\n穿衣推荐：羽绒服/
- 厚外套，重点保暖，昼夜温差大\n风力：白天西南风微
- 风，夜间西南风微风\n数据源：中国气象局 CMA\n站点：
- 海淀 (54399)
-END:VEVENT
-BEGIN:VEVENT
 UID:8007d46d500ab6e98a395b67db4eec18eac631e5@personal-calendar-free
-DTSTAMP:20261225T022815Z
+DTSTAMP:20261226T021536Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270104
 SUMMARY:元旦假期
@@ -98,7 +94,7 @@ DESCRIPTION:中国大陆节假日：元旦假期\n日期：2027-01-01 至
 END:VEVENT
 BEGIN:VEVENT
 UID:f4dd49bbf5253da928ab9a4f67ffe86cd450aded@personal-calendar-free
-DTSTAMP:20261225T022815Z
+DTSTAMP:20261226T021536Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:妇女节
@@ -106,7 +102,7 @@ DESCRIPTION:中国大陆常见节日：妇女节
 END:VEVENT
 BEGIN:VEVENT
 UID:ee093d972e566691e83dba7b69ee1e1cba88582d@personal-calendar-free
-DTSTAMP:20261225T022815Z
+DTSTAMP:20261226T021536Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:植树节
@@ -114,7 +110,7 @@ DESCRIPTION:中国大陆常见节日：植树节
 END:VEVENT
 BEGIN:VEVENT
 UID:31dd91998d82be33def7295846ed1839dd60f98e@personal-calendar-free
-DTSTAMP:20261225T022815Z
+DTSTAMP:20261226T021536Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:劳动节
@@ -122,7 +118,7 @@ DESCRIPTION:中国大陆常见节日：劳动节
 END:VEVENT
 BEGIN:VEVENT
 UID:4148c4b270879b8226ab32b0cb32c708c800c461@personal-calendar-free
-DTSTAMP:20261225T022815Z
+DTSTAMP:20261226T021536Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:青年节
@@ -130,7 +126,7 @@ DESCRIPTION:中国大陆常见节日：青年节
 END:VEVENT
 BEGIN:VEVENT
 UID:f7729bf3cdcb73c0b400c1d04020b44d732f5e91@personal-calendar-free
-DTSTAMP:20261225T022815Z
+DTSTAMP:20261226T021536Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:儿童节
@@ -138,7 +134,7 @@ DESCRIPTION:中国大陆常见节日：儿童节
 END:VEVENT
 BEGIN:VEVENT
 UID:665aa7afb42676d7d7caece821fbd7ddac9ddece@personal-calendar-free
-DTSTAMP:20261225T022815Z
+DTSTAMP:20261226T021536Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:建党节
@@ -146,7 +142,7 @@ DESCRIPTION:中国大陆常见节日：建党节
 END:VEVENT
 BEGIN:VEVENT
 UID:eb52f68e9f1336343c610f5a7229f51f4d3970a8@personal-calendar-free
-DTSTAMP:20261225T022815Z
+DTSTAMP:20261226T021536Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:建军节
@@ -154,7 +150,7 @@ DESCRIPTION:中国大陆常见节日：建军节
 END:VEVENT
 BEGIN:VEVENT
 UID:58d1ad20caff9956ee31de6606951649d9161822@personal-calendar-free
-DTSTAMP:20261225T022815Z
+DTSTAMP:20261226T021536Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270904
 SUMMARY:中国人民抗日战争胜利纪念日
@@ -163,7 +159,7 @@ DESCRIPTION:中国大陆常见节日：中国人民抗日战争胜利纪
 END:VEVENT
 BEGIN:VEVENT
 UID:49edf9f221594cdf9417dc45daf9843e0c6181e2@personal-calendar-free
-DTSTAMP:20261225T022815Z
+DTSTAMP:20261226T021536Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270911
 SUMMARY:教师节
@@ -171,7 +167,7 @@ DESCRIPTION:中国大陆常见节日：教师节
 END:VEVENT
 BEGIN:VEVENT
 UID:e0d3de11463ca0761219e1e2d8c6c43dfdc26aad@personal-calendar-free
-DTSTAMP:20261225T022815Z
+DTSTAMP:20261226T021536Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:烈士纪念日
@@ -179,7 +175,7 @@ DESCRIPTION:中国大陆常见节日：烈士纪念日
 END:VEVENT
 BEGIN:VEVENT
 UID:1579d401b4912488d1168dbf52900d05d9d1f864@personal-calendar-free
-DTSTAMP:20261225T022815Z
+DTSTAMP:20261226T021536Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
 SUMMARY:国庆节
@@ -187,7 +183,7 @@ DESCRIPTION:中国大陆常见节日：国庆节
 END:VEVENT
 BEGIN:VEVENT
 UID:d793d11efba928c28937bb0ed0a8ffc0cf0be7d7@personal-calendar-free
-DTSTAMP:20261225T022815Z
+DTSTAMP:20261226T021536Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271109
 SUMMARY:记者节
@@ -195,7 +191,7 @@ DESCRIPTION:中国大陆常见节日：记者节
 END:VEVENT
 BEGIN:VEVENT
 UID:ada4117e10fdab99bd70ef0b27e9ff9bd2cfa1f9@personal-calendar-free
-DTSTAMP:20261225T022815Z
+DTSTAMP:20261226T021536Z
 DTSTART;VALUE=DATE:20271204
 DTEND;VALUE=DATE:20271205
 SUMMARY:国家宪法日
@@ -203,7 +199,7 @@ DESCRIPTION:中国大陆常见节日：国家宪法日
 END:VEVENT
 BEGIN:VEVENT
 UID:13e030151a3c0abe5c2cb94395b7c40ff3c8c6eb@personal-calendar-free
-DTSTAMP:20261225T022815Z
+DTSTAMP:20261226T021536Z
 DTSTART;VALUE=DATE:20271213
 DTEND;VALUE=DATE:20271214
 SUMMARY:南京大屠杀死难者国家公祭日
@@ -212,80 +208,76 @@ DESCRIPTION:中国大陆常见节日：南京大屠杀死难者国家公
 END:VEVENT
 BEGIN:VEVENT
 UID:1345a0e1e6686e01b4d4b9a4ea28a6fb40833db6@personal-calendar-free
-DTSTAMP:20261225T022815Z
+DTSTAMP:20261226T021536Z
 DTSTART;VALUE=DATE:20271220
 DTEND;VALUE=DATE:20271221
 SUMMARY:澳门回归纪念日
 DESCRIPTION:中国大陆常见节日：澳门回归纪念日
 END:VEVENT
 BEGIN:VEVENT
-UID:b47db1549da16500e3cafbe4b127dd83b45b0820@personal-calendar-free
-DTSTAMP:20261225T022828Z
-DTSTART;TZID=Asia/Shanghai:20261225T200000
-DTEND;TZID=Asia/Shanghai:20261225T203000
-SUMMARY:影视每日热度：由大鹏监制\,苏彪执导的电影《骗
- 骗喜欢你》近日在广州开机…|孙阳 -…
+UID:e2fc9ddd00931677e9697896870310263e804bad@personal-calendar-free
+DTSTAMP:20261226T021540Z
+DTSTART;TZID=Asia/Shanghai:20261226T200000
+DTEND;TZID=Asia/Shanghai:20261226T203000
+SUMMARY:影视每日热度：女子全员妊娠计划第一季_女子全
+ 员妊娠计画_无删减下拉 - 全球矿产资…
 DESCRIPTION:每日热点电影/电视剧推荐，优先使用近 24 小
- 时新闻，生成时间：2026-12-25 10:28\n\n1. [电影] 由大鹏监
- 制\,苏彪执导的电影《骗骗喜欢你》近日在广州开机…|
- 孙阳\n   提炼：电影信息：由大鹏监制；关键信息：苏
- 彪执导的电影《骗骗喜欢你》近日在广州开机…|孙阳
- 。适合快速判断近期院线/平台新片和档期热度。｜来
- 源：全球矿产资源网\n\n2. [热点] 这部短剧的质量也太
- 高了，每集都那么精彩，根本停不下来【超好看短剧】
-  别动我的美女徒弟\n   提炼：热点信息：这部短剧的质
- 量也太高了；关键信息：每集都那么精彩；根本停不下
- 来【超好看短剧】 别动我的美女徒弟。适合先判断是
- 否值得继续点开。｜来源：全球矿产资源网\n\n3. [热点]
-  远大前程:听到刘七的话\,齐林不为所动|袁弘_新浪新闻
- \n   提炼：热点信息：远大前程；关键信息：听到刘七
- 的话；齐林不为所动|袁弘_新浪新闻。适合先判断是否
- 值得继续点开。｜来源：全球矿产资源网\n\n4. [热点] 
- 《浴血十四年》第33集03:司令知晓孙明凯通敌\,当即下
- 令枪决|革命片|战\n   提炼：热点信息：《浴血十四年
- 》第33集03；关键信息：司令知晓孙明凯通敌；当即下
- 令枪决|革命片|战。适合先判断是否值得继续点开。｜
- 来源：全球矿产资源网\n\n5. [电影] 以他人之名｜豆瓣
- 热门电影\n   提炼：豆瓣热门电影推荐；评分：8.5。适
- 合快速判断今天值得关注的电影。｜来源：豆瓣
+ 时新闻，生成时间：2026-12-26 10:15\n\n1. [热点] 女子全员
+ 妊娠计划第一季_女子全员妊娠计画_无删减下拉\n   提
+ 炼：热点信息：女子全员妊娠计划第一季_女子全员妊
+ 娠计画_无删减下拉。适合先判断是否值得继续点开。
+ ｜来源：全球矿产资源网\n\n2. [热点] 腾讯视频电脑版11
+ .193发布：全新播放器上线，沉浸享受高品质影音\n   提
+ 炼：热点信息：腾讯视频电脑版11.193发布；关键信息：
+ 全新播放器上线；沉浸享受高品质影音。适合先判断是
+ 否值得继续点开。｜来源：新浪财经\n\n3. [电影] 淘气
+ 电影日爆|“霉霉”演唱会大电影密钥延期\;蒋欣配音\n 
+   提炼：电影信息：淘气电影日爆|“霉霉”演唱会大电
+ 影密钥延期；关键信息：蒋欣配音。适合快速判断近期
+ 院线/平台新片和档期热度。｜来源：全球矿产资源网\n
+ \n4. [热点] 权相佑出席《布拉芙夫人》试映会:望大卖|
+ 权相佑|布拉芙夫人\n   提炼：热点信息：权相佑出席《
+ 布拉芙夫人》试映会；关键信息：望大卖|权相佑|布拉
+ 芙夫人。适合先判断是否值得继续点开。｜来源：全球
+ 矿产资源网
 END:VEVENT
 BEGIN:VEVENT
-UID:bdfca8c07541252cdac5c41d73a6fdce91a6d585@personal-calendar-free
-DTSTAMP:20261225T022828Z
-DTSTART;TZID=Asia/Shanghai:20261225T210000
-DTEND;TZID=Asia/Shanghai:20261225T213000
-SUMMARY:近期即将上映/开播：2026电影贺岁档票房已超15亿
- 元！“电影+”新业态激活光影…
+UID:b5d835687d9a9b179ae227ac45f52e66a8994e1e@personal-calendar-free
+DTSTAMP:20261226T021540Z
+DTSTART;TZID=Asia/Shanghai:20261226T210000
+DTEND;TZID=Asia/Shanghai:20261226T213000
+SUMMARY:近期即将上映/开播：【《哭泣女妖的复仇》改档
+ 至 2027 年 5 月，沙马兰新片…
 DESCRIPTION:近期即将上映/开播内容，覆盖电影、电视剧、
- 短剧、动漫，生成时间：2026-12-25 10:28\n\n1. [电影] 2026电
- 影贺岁档票房已超15亿元！“电影+”新业态激活光影消
- 费｜近期电影\n   提炼：日期：见新闻/平台官宣；演员
- /主创：见原文；简介：电影信息：2026电影贺岁档票房
- 已超15亿元；关键信息：“电影+”新业态激活光影消费
- 。适合快速判断近期院线/平台新片和档期热度。｜来
- 源：浙江在线\n\n2. [电影] 华纳兄弟大调新片档期！奈
- 沙马兰新作定档2028年、莱恩雷诺斯新片撤档｜近期电
- 影\n   提炼：日期：见新闻/平台官宣；演员/主创：见
- 原文；简介：电影信息：华纳兄弟大调新片档期；关键
- 信息：奈沙马兰新作定档2028年、莱恩雷诺斯新片撤档
- 。适合快速判断近期院线/平台新片和档期热度。｜来
- 源：VOCO News\n\n3. [动漫] 无面人篇1 月 16 日定档，克莱
- 恩这身侦探装太有戏了|诡秘之主动画第二季|夏洛克·
- 莫里亚蒂｜近期动漫\n   提炼：日期：见新闻/平台官宣
- ；演员/主创：见原文；简介：动漫信息：无面人篇1 月
-  16 日定档；关键信息：克莱恩这身侦探装太有戏了|诡
- 秘之主动画第二季|夏洛克·莫里亚蒂。适合快速判断国
- 漫/日漫更新和热度变化。｜来源：新浪网\n\n4. [电影] 
- 恰同学少年｜即将上映电影\n   提炼：日期：12月26日；
- 类型：剧情 / 历史；地区：中国大陆；热度：323人 想
- 看｜来源：豆瓣\n\n5. [电影] 沙丘3｜即将上映电影\n   
- 提炼：日期：12月31日；类型：剧情 / 动作 / 科幻；地
- 区：美国；热度：102256人 想看｜来源：豆瓣\n\n6. [电影
- ] 无名之辈：意义非凡｜即将上映电影\n   提炼：日期
- ：12月31日；类型：喜剧 / 犯罪；地区：中国大陆；热
- 度：28294人 想看｜来源：豆瓣\n\n7. [电影] 愤怒的小鸟3
- ｜即将上映电影\n   提炼：日期：12月31日；类型：喜剧
-  / 动作 / 动画；地区：美国 / 芬兰；热度：3672人 想看
- ｜来源：豆瓣
+ 短剧、动漫，生成时间：2026-12-26 10:15\n\n1. [电影] 【《
+ 哭泣女妖的复仇》改档至 2027 年 5 月，沙马兰新片定档
+  2｜近期电影\n   提炼：日期：见新闻/平台官宣；演员/
+ 主创：见原文；简介：电影信息：【《哭泣女妖的复仇
+ 》改档至 2027 年 5 月；关键信息：沙马兰新片定档 2。
+ 适合快速判断近期院线/平台新片和档期热度。｜来源
+ ：凤凰网科技\n\n2. [电影] 《天使的守望》1月8日全国上
+ 映，记录乡村医生平凡而厚重的坚守｜近期电影\n   提
+ 炼：日期：1月8日；演员/主创：见原文；简介：电影信
+ 息：《天使的守望》1月8日全国上映；关键信息：记录
+ 乡村医生平凡而厚重的坚守。适合快速判断近期院线/
+ 平台新片和档期热度。｜来源：rediandf.com\n\n3. [电视剧]
+  跨年档打响：六部新剧密集定档，央视开年大剧压阵
+ ｜近期电视剧\n   提炼：日期：见新闻/平台官宣；演员
+ /主创：见原文；简介：剧集信息：跨年档打响；关键
+ 信息：六部新剧密集定档；央视开年大剧压阵。适合快
+ 速判断今天有哪些剧在更新、开播或收官。｜来源：新
+ 浪财经\n\n4. [电视剧] 六部新剧密集定档 央视开年大剧
+ 压阵 跨年档竞争打响｜近期电视剧\n   提炼：日期：见
+ 新闻/平台官宣；演员/主创：见原文；简介：剧集信息
+ ：六部新剧密集定档 央视开年大剧压阵 跨年档竞争打
+ 响。适合快速判断今天有哪些剧在更新、开播或收官。
+ ｜来源：中华网\n\n5. [热点] 八年了，施诗否认拍短剧
+ ，盛家却成了粉丝的养老地|正午阳光影业|赵丽颖|冯绍
+ 峰|知否|施诗|短剧_新浪新闻｜近期短剧\n   提炼：日期
+ ：见新闻/平台官宣；演员/主创：见原文；简介：热点
+ 信息：八年了；关键信息：施诗否认拍短剧；盛家却成
+ 了粉丝的养老地|正午阳光影业|赵丽颖|冯绍峰|知否|施
+ 诗|短剧_新浪新闻。适合先判断是否值得继续点开。｜
+ 来源：新浪网
 END:VEVENT
 END:VCALENDAR
