@@ -6,20 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:北京海淀生活提醒
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:625ac5adb20ca677de4b85184c10991445f165bd@personal-calendar-free
-DTSTAMP:20261229T041138Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:晴 -7-9℃｜穿衣：厚外套/毛衣，注意保暖，昼夜
- 温差大
-DESCRIPTION:天气：晴\n温度：-7-9℃\n穿衣推荐：厚外套/毛
- 衣，注意保暖，昼夜温差大\n风力：白天南风微风，夜
- 间北风微风\n数据源：中国气象局 CMA\n站点：海淀 (54399
- )
-END:VEVENT
-BEGIN:VEVENT
 UID:a3452f150ce4ef727b0ea9d9186a6eb0f72b20f3@personal-calendar-free
-DTSTAMP:20261229T041138Z
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:多云 -4-5℃｜穿衣：羽绒服/厚外套，重点保暖
@@ -28,29 +16,29 @@ DESCRIPTION:天气：多云\n温度：-4-5℃\n穿衣推荐：羽绒服/
  ~4级\n数据源：中国气象局 CMA\n站点：海淀 (54399)
 END:VEVENT
 BEGIN:VEVENT
-UID:d9c25d71e5b97a6bfe45093a923924c6b3e08fb9@personal-calendar-free
-DTSTAMP:20261229T041138Z
+UID:34f02682630d006eff77ce03439e46e2c8684468@personal-calendar-free
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:晴 -10--3℃｜穿衣：羽绒服/厚外套，重点保暖
-DESCRIPTION:天气：晴\n温度：-10--3℃\n穿衣推荐：羽绒服/
- 厚外套，重点保暖\n风力：白天西北风3~4级，夜间北风
- 微风\n数据源：中国气象局 CMA\n站点：海淀 (54399)
+SUMMARY:晴 -12--3℃｜穿衣：羽绒服/厚外套，重点保暖
+DESCRIPTION:天气：晴\n温度：-12--3℃\n穿衣推荐：羽绒服/
+ 厚外套，重点保暖\n风力：白天西北风3~4级，夜间西南
+ 风微风\n数据源：中国气象局 CMA\n站点：海淀 (54399)
 END:VEVENT
 BEGIN:VEVENT
 UID:4f3c51202c9873aa74b37f136648763476338be1@personal-calendar-free
-DTSTAMP:20261229T041138Z
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:晴转多云 -7--1℃｜穿衣：羽绒服/厚外套，重点保
  暖
 DESCRIPTION:天气：晴转多云\n温度：-7--1℃\n穿衣推荐：羽
- 绒服/厚外套，重点保暖\n风力：白天西南风微风，夜间
- 西风微风\n数据源：中国气象局 CMA\n站点：海淀 (54399)
+ 绒服/厚外套，重点保暖\n风力：白天南风微风，夜间西
+ 北风微风\n数据源：中国气象局 CMA\n站点：海淀 (54399)
 END:VEVENT
 BEGIN:VEVENT
 UID:8a478065c92ba609938eec4575a9ed2dfc49b285@personal-calendar-free
-DTSTAMP:20261229T041138Z
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:晴 -6-2℃｜穿衣：羽绒服/厚外套，重点保暖
@@ -60,7 +48,7 @@ DESCRIPTION:天气：晴\n温度：-6-2℃\n穿衣推荐：羽绒服/厚
 END:VEVENT
 BEGIN:VEVENT
 UID:e664f8209897fa103c5e7a5d09696c9ef499152f@personal-calendar-free
-DTSTAMP:20261229T041138Z
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:多云转晴 -6-4℃｜穿衣：羽绒服/厚外套，重点保
@@ -72,7 +60,7 @@ DESCRIPTION:天气：多云转晴\n温度：-6-4℃\n穿衣推荐：羽
 END:VEVENT
 BEGIN:VEVENT
 UID:381da151914b1fc4c8daf1e8c691795f395dee7d@personal-calendar-free
-DTSTAMP:20261229T041138Z
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:晴转多云 -6-3℃｜穿衣：羽绒服/厚外套，重点保
@@ -82,8 +70,20 @@ DESCRIPTION:天气：晴转多云\n温度：-6-3℃\n穿衣推荐：羽
  西风微风\n数据源：中国气象局 CMA\n站点：海淀 (54399)
 END:VEVENT
 BEGIN:VEVENT
+UID:c8a0c38d644c6219ca0572b3152dc242a00134ed@personal-calendar-free
+DTSTAMP:20261230T023829Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:多云转晴 -7-1℃｜穿衣：羽绒服/厚外套，重点保
+ 暖
+DESCRIPTION:天气：多云转晴\n温度：-7-1℃\n穿衣推荐：羽
+ 绒服/厚外套，重点保暖\n风力：白天西南风微风，夜间
+ 西南风微风\n数据源：中国气象局 CMA\n站点：海淀 (54399
+ )
+END:VEVENT
+BEGIN:VEVENT
 UID:8007d46d500ab6e98a395b67db4eec18eac631e5@personal-calendar-free
-DTSTAMP:20261229T041138Z
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270104
 SUMMARY:元旦假期
@@ -92,7 +92,7 @@ DESCRIPTION:中国大陆节假日：元旦假期\n日期：2027-01-01 至
 END:VEVENT
 BEGIN:VEVENT
 UID:f4dd49bbf5253da928ab9a4f67ffe86cd450aded@personal-calendar-free
-DTSTAMP:20261229T041138Z
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:妇女节
@@ -100,7 +100,7 @@ DESCRIPTION:中国大陆常见节日：妇女节
 END:VEVENT
 BEGIN:VEVENT
 UID:ee093d972e566691e83dba7b69ee1e1cba88582d@personal-calendar-free
-DTSTAMP:20261229T041138Z
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:植树节
@@ -108,7 +108,7 @@ DESCRIPTION:中国大陆常见节日：植树节
 END:VEVENT
 BEGIN:VEVENT
 UID:31dd91998d82be33def7295846ed1839dd60f98e@personal-calendar-free
-DTSTAMP:20261229T041138Z
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:劳动节
@@ -116,7 +116,7 @@ DESCRIPTION:中国大陆常见节日：劳动节
 END:VEVENT
 BEGIN:VEVENT
 UID:4148c4b270879b8226ab32b0cb32c708c800c461@personal-calendar-free
-DTSTAMP:20261229T041138Z
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:青年节
@@ -124,7 +124,7 @@ DESCRIPTION:中国大陆常见节日：青年节
 END:VEVENT
 BEGIN:VEVENT
 UID:f7729bf3cdcb73c0b400c1d04020b44d732f5e91@personal-calendar-free
-DTSTAMP:20261229T041138Z
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:儿童节
@@ -132,7 +132,7 @@ DESCRIPTION:中国大陆常见节日：儿童节
 END:VEVENT
 BEGIN:VEVENT
 UID:665aa7afb42676d7d7caece821fbd7ddac9ddece@personal-calendar-free
-DTSTAMP:20261229T041138Z
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:建党节
@@ -140,7 +140,7 @@ DESCRIPTION:中国大陆常见节日：建党节
 END:VEVENT
 BEGIN:VEVENT
 UID:eb52f68e9f1336343c610f5a7229f51f4d3970a8@personal-calendar-free
-DTSTAMP:20261229T041138Z
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:建军节
@@ -148,7 +148,7 @@ DESCRIPTION:中国大陆常见节日：建军节
 END:VEVENT
 BEGIN:VEVENT
 UID:58d1ad20caff9956ee31de6606951649d9161822@personal-calendar-free
-DTSTAMP:20261229T041138Z
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270904
 SUMMARY:中国人民抗日战争胜利纪念日
@@ -157,7 +157,7 @@ DESCRIPTION:中国大陆常见节日：中国人民抗日战争胜利纪
 END:VEVENT
 BEGIN:VEVENT
 UID:49edf9f221594cdf9417dc45daf9843e0c6181e2@personal-calendar-free
-DTSTAMP:20261229T041138Z
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270911
 SUMMARY:教师节
@@ -165,7 +165,7 @@ DESCRIPTION:中国大陆常见节日：教师节
 END:VEVENT
 BEGIN:VEVENT
 UID:e0d3de11463ca0761219e1e2d8c6c43dfdc26aad@personal-calendar-free
-DTSTAMP:20261229T041138Z
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:烈士纪念日
@@ -173,7 +173,7 @@ DESCRIPTION:中国大陆常见节日：烈士纪念日
 END:VEVENT
 BEGIN:VEVENT
 UID:1579d401b4912488d1168dbf52900d05d9d1f864@personal-calendar-free
-DTSTAMP:20261229T041138Z
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
 SUMMARY:国庆节
@@ -181,7 +181,7 @@ DESCRIPTION:中国大陆常见节日：国庆节
 END:VEVENT
 BEGIN:VEVENT
 UID:d793d11efba928c28937bb0ed0a8ffc0cf0be7d7@personal-calendar-free
-DTSTAMP:20261229T041138Z
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271109
 SUMMARY:记者节
@@ -189,7 +189,7 @@ DESCRIPTION:中国大陆常见节日：记者节
 END:VEVENT
 BEGIN:VEVENT
 UID:ada4117e10fdab99bd70ef0b27e9ff9bd2cfa1f9@personal-calendar-free
-DTSTAMP:20261229T041138Z
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20271204
 DTEND;VALUE=DATE:20271205
 SUMMARY:国家宪法日
@@ -197,7 +197,7 @@ DESCRIPTION:中国大陆常见节日：国家宪法日
 END:VEVENT
 BEGIN:VEVENT
 UID:13e030151a3c0abe5c2cb94395b7c40ff3c8c6eb@personal-calendar-free
-DTSTAMP:20261229T041138Z
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20271213
 DTEND;VALUE=DATE:20271214
 SUMMARY:南京大屠杀死难者国家公祭日
@@ -206,64 +206,67 @@ DESCRIPTION:中国大陆常见节日：南京大屠杀死难者国家公
 END:VEVENT
 BEGIN:VEVENT
 UID:1345a0e1e6686e01b4d4b9a4ea28a6fb40833db6@personal-calendar-free
-DTSTAMP:20261229T041138Z
+DTSTAMP:20261230T023829Z
 DTSTART;VALUE=DATE:20271220
 DTEND;VALUE=DATE:20271221
 SUMMARY:澳门回归纪念日
 DESCRIPTION:中国大陆常见节日：澳门回归纪念日
 END:VEVENT
 BEGIN:VEVENT
-UID:fd90d5a9774fc5892a3ccc9b03d00418504bb2ab@personal-calendar-free
-DTSTAMP:20261229T041149Z
-DTSTART;TZID=Asia/Shanghai:20261229T200000
-DTEND;TZID=Asia/Shanghai:20261229T203000
-SUMMARY:影视每日热度：比比东的下面被唐三桶的不亦乐
- 乎官方版-比比东的下面 - 全球矿产资源…
+UID:30c24435ef330b9db7d69faa1979b11c29180be3@personal-calendar-free
+DTSTAMP:20261230T023844Z
+DTSTART;TZID=Asia/Shanghai:20261230T200000
+DTEND;TZID=Asia/Shanghai:20261230T203000
+SUMMARY:影视每日热度：《哈利·波特》剧集首播创HBO+HBO M
+ ax纪录！三天全平台观看量…
 DESCRIPTION:每日热点电影/电视剧推荐，优先使用近 24 小
- 时新闻，生成时间：2026-12-29 12:11\n\n1. [热点] 比比东的
- 下面被唐三桶的不亦乐乎官方版-比比东的下面\n   提炼
- ：热点信息：比比东的下面被唐三桶的不亦乐乎官方版
- -比比东的下面。适合先判断是否值得继续点开。｜来
- 源：全球矿产资源网\n\n2. [热点] 鬼火少年制造的速度
- 与激情的12级旋风横扫千军_网易视频\n   提炼：热点信
- 息：鬼火少年制造的速度与激情的12级旋风横扫千军_网
- 易视频。适合先判断是否值得继续点开。｜来源：全球
- 矿产资源网\n\n3. [热点] 孙尚香坐钢筋是什么意思?网络
- 梗与真实语境解析 - 凤凰\n   提炼：热点信息：孙尚香
- 坐钢筋是什么意思?网络梗与真实语境解析 - 凤凰。适
- 合先判断是否值得继续点开。｜来源：全球矿产资源网
- \n\n4. [热点] 《忘川风华录》实用地卡推荐_百度知道\n  
-  提炼：热点信息：《忘川风华录》实用地卡推荐_百度
- 知道。适合先判断是否值得继续点开。｜来源：全球矿
- 产资源网\n\n5. [电影] 以他人之名｜豆瓣热门电影\n   提
- 炼：豆瓣热门电影推荐；评分：8.4。适合快速判断今天
- 值得关注的电影。｜来源：豆瓣
+ 时新闻，生成时间：2026-12-30 10:38\n\n1. [电视剧] 《哈利
+ ·波特》剧集首播创HBO+HBO Max纪录！三天全平台观看量46
+ 80万 成历史性时刻\n   提炼：剧集信息：《哈利·波特
+ 》剧集首播创HBO+HBO Max纪录；关键信息：三天全平台观
+ 看量4680万 成历史性时刻。适合快速判断今天有哪些剧
+ 在更新、开播或收官。｜来源：中国娱乐网\n\n2. [电影]
+  以他人之名｜豆瓣热门电影\n   提炼：豆瓣热门电影推
+ 荐；评分：8.4。适合快速判断今天值得关注的电影。｜
+ 来源：豆瓣\n\n3. [电影] 克里夫·布斯的惊险再冒险｜豆
+ 瓣热门电影\n   提炼：豆瓣热门电影推荐；评分：7.9。
+ 适合快速判断今天值得关注的电影。｜来源：豆瓣\n\n4.
+  [电视剧] 哈利·波特与魔法石｜豆瓣热门电视剧\n   提
+ 炼：豆瓣热门电视剧推荐；评分：8.9。适合快速判断今
+ 天值得关注的电视剧。｜来源：豆瓣\n\n5. [电视剧] 美
+ 顺与长生｜豆瓣热门电视剧\n   提炼：豆瓣热门电视剧
+ 推荐；评分：暂无评分。适合快速判断今天值得关注的
+ 电视剧。｜来源：豆瓣
 END:VEVENT
 BEGIN:VEVENT
-UID:ff0b341b6cf41819afc3ab1bbf8e9eab2025ca33@personal-calendar-free
-DTSTAMP:20261229T041149Z
-DTSTART;TZID=Asia/Shanghai:20261229T210000
-DTEND;TZID=Asia/Shanghai:20261229T213000
-SUMMARY:近期即将上映/开播：陈立农《差一点》MV催泪上
- 线 电影《活久久》跨年赴约苏州路演…
+UID:991493a26d6d1c8577c63a5b5c01a0989010188c@personal-calendar-free
+DTSTAMP:20261230T023844Z
+DTSTART;TZID=Asia/Shanghai:20261230T210000
+DTEND;TZID=Asia/Shanghai:20261230T213000
+SUMMARY:近期即将上映/开播：光影赴新岁，17部新片陪你
+ 跨年｜近期电影
 DESCRIPTION:近期即将上映/开播内容，覆盖电影、电视剧、
- 短剧、动漫，生成时间：2026-12-29 12:11\n\n1. [电影] 陈立
- 农《差一点》MV催泪上线 电影《活久久》跨年赴约苏州
- 路演全国首站开跑｜近期电影\n   提炼：日期：见新闻/
- 平台官宣；演员/主创：见原文；简介：电影信息：陈
- 立农《差一点》MV催泪上线 电影《活久久》跨年赴约苏
- 州路演全国首站开跑。适合快速判断近期院线/平台新
- 片和档期热度。｜来源：rediandf.com\n\n2. [电影] 沙丘3｜
- 即将上映电影\n   提炼：日期：12月31日；类型：剧情 / 
- 动作 / 科幻；地区：美国；热度：103458人 想看｜来源
- ：豆瓣\n\n3. [电影] 无名之辈：意义非凡｜即将上映电
- 影\n   提炼：日期：12月31日；类型：喜剧 / 犯罪；地区
- ：中国大陆；热度：28691人 想看｜来源：豆瓣\n\n4. [电
- 影] 林冲：风雪山神庙｜即将上映电影\n   提炼：日期
- ：12月31日；类型：剧情 / 动作 / 动画；地区：中国大
- 陆；热度：4815人 想看｜来源：豆瓣\n\n5. [电影] 愤怒的
- 小鸟3｜即将上映电影\n   提炼：日期：12月31日；类型
- ：喜剧 / 动作 / 动画；地区：美国 / 芬兰；热度：3741
- 人 想看｜来源：豆瓣
+ 短剧、动漫，生成时间：2026-12-30 10:38\n\n1. [电影] 光影
+ 赴新岁，17部新片陪你跨年｜近期电影\n   提炼：日期
+ ：见新闻/平台官宣；演员/主创：见原文；简介：电影
+ 信息：光影赴新岁；关键信息：17部新片陪你跨年。适
+ 合快速判断近期院线/平台新片和档期热度。｜来源：
+ 京报网\n\n2. [电视剧] 士兵荣耀剧情｜最新追剧日历／
+ 更新时间＋演员角色简介｜近期电视剧\n   提炼：日期
+ ：见新闻/平台官宣；演员/主创：见原文；简介：剧集
+ 信息：士兵荣耀剧情｜最新追剧日历／更新时间＋演员
+ 角色简介。适合快速判断今天有哪些剧在更新、开播或
+ 收官。｜来源：香港01\n\n3. [电影] 沙丘3｜即将上映电
+ 影\n   提炼：日期：12月31日；类型：剧情 / 动作 / 科幻
+ ；地区：美国；热度：103813人 想看｜来源：豆瓣\n\n4. [
+ 电影] 无名之辈：意义非凡｜即将上映电影\n   提炼：
+ 日期：12月31日；类型：喜剧 / 犯罪；地区：中国大陆
+ ；热度：28843人 想看｜来源：豆瓣\n\n5. [电影] 林冲：
+ 风雪山神庙｜即将上映电影\n   提炼：日期：12月31日；
+ 类型：剧情 / 动作 / 动画；地区：中国大陆；热度：518
+ 1人 想看｜来源：豆瓣\n\n6. [电影] 愤怒的小鸟3｜即将
+ 上映电影\n   提炼：日期：12月31日；类型：喜剧 / 动作
+  / 动画；地区：美国 / 芬兰；热度：3768人 想看｜来源
+ ：豆瓣
 END:VEVENT
 END:VCALENDAR
